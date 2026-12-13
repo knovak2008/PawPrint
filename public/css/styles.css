@@ -1,0 +1,253 @@
+header {
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #30483B;
+    background-color: #F7F3EA;
+    text-align: center;
+}
+
+footer{
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #30483B;
+    background-color: #F7F3EA;
+    text-align: center;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #30483B;
+    background-color: #F7F3EA;
+    text-align: center;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: #30483B;
+    text-align: center;
+}
+
+p{
+    margin-top: 0;
+    color: #6b5847;
+    text-align: center;
+}
+
+ul {
+  list-style-type: disc;
+  list-style-position: inside;
+  text-align: center;
+}
+
+li::marker {
+  color: #8FA58A; /* Sage Green accent */
+  font-size: 1.2em;
+}
+
+section {
+    background-color: #F7F3EA;
+    border: 1px solid #8fa58a;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+img {
+    height: 400px;
+}
+
+.form-card {
+  background: var(--card-white, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(48, 72, 59, 0.08);
+  padding: 36px 40px;
+  border: 1px solid rgba(185, 165, 141, 0.25);
+}
+
+.form-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.form-header .badge {
+  display: inline-block;
+  background-color: #eaf1e9;
+  color: var(--forest-green, #30483B);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 10px;
+}
+
+.form-header h1 {
+  color: var(--forest-green, #30483B);
+  margin: 0 0 8px 0;
+  font-size: 1.85rem;
+}
+
+.form-header .subtitle {
+  color: var(--text-brown, #6B5847);
+  font-size: 1rem;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Fieldsets & Grouping */
+.form-section {
+  border: 1px solid #e2dacd;
+  border-radius: 12px;
+  padding: 20px 22px;
+  margin-bottom: 24px;
+  background-color: #faf8f5;
+}
+
+.form-section legend {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--forest-green, #30483B);
+  padding: 0 8px;
+}
+
+/* Responsive Two-Column Grid */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-brown, #6B5847);
+  margin-bottom: 6px;
+}
+
+.form-group .required {
+  color: #c85a48;
+}
+
+/* Form Controls */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  border: 1px solid var(--warm-taupe, #B9A58D);
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 0.95rem;
+  color: #303633;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--sage-green, #8FA58A);
+  box-shadow: 0 0 0 3px rgba(143, 165, 138, 0.25);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+/* Actions & Footer */
+.form-footer {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.form-note {
+  color: var(--text-brown, #6B5847);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+.btn-primary {
+  background-color: var(--sage-green, #8FA58A);
+  color: #ffffff;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 32px;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(48, 72, 59, 0.15);
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--forest-green, #30483B);
+  transform: translateY(-1px);
+}
+
+/* Pet of the Month Grid & Cards */
+.winners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.winner-card {
+  background-color: #faf8f5;
+  border: 1px solid #e2dacd;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(48, 72, 59, 0.05);
+}
+
+.month-banner {
+  display: inline-block;
+  background-color: var(--sage-green, #8FA58A);
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 4px 14px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+
+.winner-card h3 {
+  color: var(--forest-green, #30483B);
+  font-size: 1.4rem;
+  margin: 0 0 4px 0;
+}
+
+.pet-breed {
+  color: var(--warm-taupe, #B9A58D);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 0 0 12px 0;
+}
+
+.pet-fact {
+  color: var(--text-brown, #6B5847);
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.5;
+  margin: 0;
+}
+.winner-photo {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  border: 2px solid var(--warm-taupe, #B9A58D);
+  display: block;
+}

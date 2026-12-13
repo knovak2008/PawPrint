@@ -1,0 +1,41 @@
+<%- include("partials/header") %>
+
+<main class="page-container">
+  <div class="form-card">
+    <header class="form-header">
+      <span class="badge">🐾 Team Saved!</span>
+      <h1>Their Healthcare Heroes Are On File! 🩺</h1>
+    </header>
+
+    <div class="confirmation-body">
+      <p>
+        <strong><%= clinicName %></strong> has been filed away as your primary clinic.
+      </p>
+
+      <% if (primaryVet) { %>
+        <p>
+          Primary care veterinarian: <strong><%= primaryVet %></strong>
+        </p>
+      <% } %>
+
+      <% if (clinicPhone) { %>
+        <p>
+          Quick call contact: <strong><%= clinicPhone %></strong>
+        </p>
+      <% } %>
+
+      <p class="form-note">
+        Everything is organized so you never have to scramble for phone numbers or insurance cards when it matters most.
+      </p>
+    </div>
+
+    <div class="form-footer">
+      <a href="/vet-info" class="btn-primary" style="text-decoration: none; display: inline-block;">Update Vet Info</a>
+      <p style="margin-top: 16px;">
+        <a href="/pet-info">View Pet Profiles</a> | <a href="/owner-info">Owner Details</a>
+      </p>
+    </div>
+  </div>
+</main>
+
+<%- include("partials/footer") %>

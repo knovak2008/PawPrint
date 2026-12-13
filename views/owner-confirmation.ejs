@@ -1,0 +1,34 @@
+<%- include("partials/header") %>
+
+<main class="page-container">
+  <div class="form-card text-center">
+    <header class="form-header">
+      <span class="badge">🐾 Saved!</span>
+      <h1>You're All Set, Treat Provider! 🦴</h1>
+    </header>
+
+    <div class="confirmation-body">
+      <p>
+        Thanks, <strong><%= fullName %></strong>! Your contact preferences have been securely saved.
+      </p>
+
+      <p>
+        Whenever your pets need you, sitters and clinics will know to reach out via 
+        <strong><%= preferredContact || "your preferred contact method" %></strong>.
+      </p>
+
+      <p class="form-note">
+        Less paperwork means more playtime—go enjoy some couch cuddles!
+      </p>
+    </div>
+
+    <div class="form-footer">
+      <a href="/owner-info" class="btn-primary" style="text-decoration: none; display: inline-block;">Update Info</a>
+      <p style="margin-top: 16px;">
+        <a href="/pet-info">View or Add Pet Profiles &rarr;</a>
+      </p>
+    </div>
+  </div>
+</main>
+
+<%- include("partials/footer") %>

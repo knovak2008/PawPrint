@@ -1,0 +1,27 @@
+<%- include("partials/header") %>
+
+<main>
+    <section>
+        <h1>Pawsome News! 🐾</h1>
+
+        <p>
+            <strong><%= petName %></strong> the <%= breed %> is officially on the books!
+        </p>
+
+        <p>
+            We've safely filed away all their VIP details—including their love for 
+            <em><%= favoriteFood || "tasty treats" %></em> and playing with 
+            <em><%= favoriteToy || "their favorite toy" %></em>.
+        </p>
+
+        <p>
+            Give <%= petName %> a gentle belly rub for us while we tuck their records away safely.
+        </p>
+
+        <p>
+            <a href="/pet-info">Add another pet</a> | <a href="/owner-info">Add owner details</a>
+        </p>
+    </section>
+</main>
+
+<%- include("partials/footer") %>

@@ -1,0 +1,108 @@
+<%- include("partials/header") %>
+
+<main class="page-container">
+  <div class="form-card">
+    <header class="form-header">
+      <span class="badge">🐾 Pet Parent</span>
+      <h1><%= pageTitle %></h1>
+      <p class="subtitle"><%= welcomeMessage %></p>
+    </header>
+
+    <form action="/owner-info" method="POST" class="styled-form">
+
+      <!-- Section 1: Contact Information -->
+      <fieldset class="form-section">
+        <legend>Contact Information</legend>
+
+        <div class="form-grid">
+          <div class="form-group full-width">
+            <label for="fullName">Full Name <span class="required">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="e.g., Alex Morgan" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g., (555) 012-3456" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="e.g., alex@example.com" required>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="preferredContact">Preferred Contact Method</label>
+            <select id="preferredContact" name="preferredContact">
+              <option value="">Select an option</option>
+              <option value="Phone Call">Phone Call</option>
+              <option value="Text Message">Text Message</option>
+              <option value="Email">Email</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 2: Home Address -->
+      <fieldset class="form-section">
+        <legend>Home Address</legend>
+
+        <div class="form-grid">
+          <div class="form-group full-width">
+            <label for="streetAddress">Street Address</label>
+            <input type="text" id="streetAddress" name="streetAddress" placeholder="e.g., 124 Blossom Lane">
+          </div>
+
+          <div class="form-group">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" placeholder="e.g., Portland">
+          </div>
+
+          <div class="form-group">
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" placeholder="e.g., OR">
+          </div>
+
+          <div class="form-group">
+            <label for="zipCode">ZIP Code</label>
+            <input type="text" id="zipCode" name="zipCode" placeholder="e.g., 97201">
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 3: Emergency & Household Notes -->
+      <fieldset class="form-section">
+        <legend>Emergency & Care Details</legend>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="emergencyContactName">Secondary / Emergency Contact</label>
+            <input type="text" id="emergencyContactName" name="emergencyContactName" placeholder="e.g., Jordan Lee">
+          </div>
+
+          <div class="form-group">
+            <label for="emergencyContactPhone">Emergency Contact Phone</label>
+            <input type="tel" id="emergencyContactPhone" name="emergencyContactPhone" placeholder="e.g., (555) 987-6543">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="emergencyContactRelationship">Relationship to Pet / Family</label>
+            <input type="text" id="emergencyContactRelationship" name="emergencyContactRelationship" placeholder="e.g., Co-owner, Sitter, Family member">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="homeCareNotes">Home Care / Access Notes</label>
+            <textarea id="homeCareNotes" name="homeCareNotes" rows="3" placeholder="Gate codes, key locations, alarm details, or sitter instructions..."></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="form-footer">
+        <p class="form-note"><em>Keep your contact details up to date so sitters, clinics, and microchip registries always know how to reach you[cite: 1].</em></p>
+        <button type="submit" class="btn-primary">Save Owner Profile 🦴</button>
+      </div>
+
+    </form>
+  </div>
+</main>
+
+<%- include("partials/footer") %>

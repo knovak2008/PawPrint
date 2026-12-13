@@ -1,0 +1,80 @@
+<%- include("partials/header") %>
+
+<main class="page-container">
+  <div class="form-card">
+    <header class="form-header">
+      <span class="badge">🏆 Hall of Fame</span>
+      <h1>Pet of the Month 🐾</h1>
+      <p class="subtitle">Celebrating the VIPs who bring extra joy, chaos, and muddy paw prints to our lives.</p>
+    </header>
+
+    <!-- Existing Array Loop -->
+    <div class="winners-grid">
+      <% winners.forEach(function(pet) { %>
+        <article class="winner-card">
+          <div class="month-banner"><%= pet.month %></div>
+          
+          <% if (pet.image) { %>
+            <img src="<%= pet.image %>" alt="Photo of <%= pet.name %>" class="winner-photo">
+          <% } %>
+
+          <h3><%= pet.name %></h3>
+          <p class="pet-breed"><%= pet.breed %></p>
+          <p class="pet-fact">“<%= pet.funFact %>”</p>
+        </article>
+      <% }); %>
+    </div>
+
+    <hr style="border: 0; border-top: 1px solid #e2dacd; margin: 36px 0;">
+
+    <!-- New POST Form to Add to the Array -->
+    <form action="/pet-of-the-month" method="POST" class="styled-form">
+      <fieldset class="form-section">
+        <legend>Add a Monthly Winner 🐾</legend>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="month">Month <span class="required">*</span></label>
+            <select id="month" name="month" required>
+              <option value="">Select month</option>
+              <option value="May">May</option>
+              <option value="June">June</option>
+              <option value="July">July</option>
+              <option value="August">August</option>
+              <option value="September">September</option>
+              <option value="October">October</option>
+              <option value="November">November</option>
+              <option value="December">December</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="name">Pet Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="e.g., Daisy" required>
+          </div>
+
+          <div class="form-group">
+            <label for="breed">Breed <span class="required">*</span></label>
+            <input type="text" id="breed" name="breed" placeholder="e.g., Beagle" required>
+          </div>
+
+          <div class="form-group">
+            <label for="image">Photo Path or URL</label>
+            <input type="text" id="image" name="image" placeholder="/images/daisy.jpg">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="funFact">Fun Fact or Claim to Fame <span class="required">*</span></label>
+            <input type="text" id="funFact" name="funFact" placeholder="e.g., Knows how to open the pantry door." required>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="form-footer">
+        <button type="submit" class="btn-primary">Add to Hall of Fame 🏆</button>
+      </div>
+    </form>
+  </div>
+</main>
+
+<%- include("partials/footer") %>

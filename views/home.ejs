@@ -1,0 +1,30 @@
+<%- include("partials/header") %>
+
+<main class="page-container">
+  <section class="home-hero card">
+    <div class="hero-image-wrapper">
+      <img src="/images/PawPrints.png" alt="PawPrints cozy pet illustration" class="hero-image">
+    </div>
+
+    <div class="hero-content">
+      <span class="badge">🐾 Welcome to PawPrints</span>
+      <h1><%= headline %></h1>
+      <h2 class="subheadline"><%= subheadline %></h2>
+
+      <p class="hero-description">
+        <%= description %>
+      </p>
+
+      <blockquote class="closing-sentiment">
+        “<%= sentiment %>”
+      </blockquote>
+
+      <div class="hero-actions">
+        <a href="/pet-info" class="btn-primary">Add a Pet Profile 🐾</a>
+        <a href="/about" class="btn-secondary">Learn More</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include("partials/footer") %>
