@@ -17,7 +17,7 @@ app.use((req, res, next) => {
 });
 
 app.use(express.static("public"));
-const PORT = 3330;
+const PORT = process.env.PORT || 3330;
 
 const pets = [
     {
